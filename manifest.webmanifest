@@ -1,0 +1,9 @@
+{
+  "name": "กระเป๋าเงินของฉัน",
+  "short_name": "กระเป๋าเงิน",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0c1525",
+  "theme_color": "#101a2b",
+  "description": "จัดการรายรับ กองเงิน และรายจ่ายส่วนตัว"
+}

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101a2b">
+<link rel="manifest" href="manifest.webmanifest">
+<title>กระเป๋าเงินของฉัน</title>
+<style>
+:root{--bg:#0c1525;--panel:#142238;--panel2:#1c304b;--text:#f3f7ff;--muted:#a5b4ca;--blue:#79b7ff;--green:#55dfad;--red:#ff8492;--line:#2b405c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:14px;padding:12px 14px;background:linear-gradient(135deg,#86c7ff,#5fa8f4);color:#071426;font-weight:750;box-shadow:0 4px 10px #0002}.app{max-width:760px;margin:auto;padding:18px 14px 100px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.brand{font-weight:850;letter-spacing:.01em;font-size:18px}.sub{color:var(--muted);font-size:12px}.month{background:var(--panel);color:var(--text);border:1px solid var(--line);padding:8px;border-radius:10px}.hero{background:linear-gradient(125deg,#214d78,#25345c 68%,#3c3768);padding:20px;border-radius:24px;margin-bottom:14px;position:relative;overflow:hidden;box-shadow:0 12px 28px #0003}.hero:after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:#ffffff0c;right:-45px;top:-65px}.hero-mascot{position:absolute;right:16px;top:18px;width:86px;height:86px;z-index:1;filter:drop-shadow(0 6px 5px #07142666)}.hero .stats{position:relative;z-index:1}.hero small{color:#c0d8f8}.balance{font-size:34px;font-weight:850;margin:5px 0 16px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{background:#ffffff12;padding:12px;border-radius:14px;border:1px solid #ffffff0b}.stat b{display:block;font-size:17px;margin-top:5px;overflow-wrap:anywhere}.green{color:var(--green)}.red{color:var(--red)}.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2}.tab{background:var(--panel);color:var(--muted);padding:10px 4px;font-size:12px;line-height:1.45;border:1px solid var(--line)}.tab.active{background:linear-gradient(135deg,#83c4ff,#65a9f4);color:#071426;border-color:transparent;box-shadow:0 5px 14px #4a9fff33}.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:16px;margin:12px 0;box-shadow:0 5px 16px #00000012}.row{display:flex;justify-content:space-between;gap:10px;align-items:center}.section{font-size:18px;font-weight:800;margin:4px 0 12px}.muted{color:var(--muted)}.field{display:grid;gap:6px;margin:10px 0}.field label{font-size:12px;color:var(--muted)}input,select,textarea{width:100%;background:#0c1728;color:var(--text);border:1px solid var(--line);border-radius:11px;padding:12px;min-width:0}textarea{min-height:70px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.full{width:100%;margin-top:8px}.list{display:grid;gap:8px}.item{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:13px;background:var(--panel2);border-radius:15px;border:1px solid #ffffff08}.item small{display:block;color:var(--muted);margin-top:3px}.amount{font-weight:800;white-space:nowrap}.pill{font-size:11px;padding:4px 8px;border-radius:20px;background:#28415f;color:#c9e2ff}.bar{height:8px;background:#27374d;border-radius:20px;overflow:hidden;margin-top:7px}.bar span{display:block;height:100%;background:var(--blue)}.danger{background:#512733;color:#ffdce1}.secondary{background:#263a55;color:var(--text)}.hidden{display:none!important}.empty{text-align:center;padding:24px;color:var(--muted)}.foot{color:var(--muted);font-size:11px;text-align:center;margin:22px 0}.tag{display:inline-block;background:#263a55;color:#c9dcf4;border-radius:7px;padding:3px 7px;font-size:11px;margin:3px 3px 0 0}
+
+.top-actions{display:flex;align-items:center;gap:8px}.theme-toggle{display:flex;align-items:center;gap:6px;padding:8px 10px;border-radius:30px;background:var(--panel);color:var(--text);border:1px solid var(--line);box-shadow:none;font-size:11px;white-space:nowrap}.switch-track{width:30px;height:17px;background:var(--line);border-radius:20px;padding:2px;display:inline-flex;align-items:center}.switch-knob{width:13px;height:13px;border-radius:50%;background:#fff;display:block;transition:transform .2s}.theme-toggle.light .switch-track{background:#8abfff}.theme-toggle.light .switch-knob{transform:translateX(13px)}
+.fund-card{padding:14px;background:var(--panel2);border:1px solid var(--line);border-radius:16px}.fund-meta{font-size:12px;color:var(--muted)}.fund-values{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:10px}.fund-values div{background:var(--panel);padding:8px;border-radius:10px;min-width:0}.fund-values small{display:block;color:var(--muted);font-size:10px}.fund-values b{display:block;font-size:13px;overflow-wrap:anywhere;margin-top:3px}.overdraw{color:var(--red)!important}.positive{color:var(--green)!important}
+body[data-theme="light"]{--bg:#f3f6fb;--panel:#ffffff;--panel2:#f7f9fd;--text:#1c2b40;--muted:#687991;--blue:#3989e8;--green:#13865f;--red:#d94d61;--line:#dce5f0}
+body[data-theme="light"] input,body[data-theme="light"] select,body[data-theme="light"] textarea{background:#fff;color:var(--text);border-color:var(--line)}body[data-theme="light"] .tabs{background:var(--bg)}body[data-theme="light"] .tab{background:#fff;color:var(--muted)}body[data-theme="light"] .tab.active{background:linear-gradient(135deg,#d9ecff,#acd5ff);color:#17375c}body[data-theme="light"] .secondary{background:#e5edf7;color:#23364e}body[data-theme="light"] .danger{background:#ffe5e9;color:#a92e43}body[data-theme="light"] .pill{background:#e4effb;color:#31577e}body[data-theme="light"] .bar{background:#e1e9f2}body[data-theme="light"] .hero{background:linear-gradient(125deg,#2c6ba4,#3f5e9a 68%,#7167a5);color:#fff}body[data-theme="light"] .hero small{color:#e1efff}
+@media(max-width:520px){.app{padding:14px 11px 90px}.top{align-items:flex-start}.top-actions{flex-direction:column;align-items:flex-end;gap:5px}.theme-toggle{padding:6px 8px}.month{max-width:145px}.fund-values{gap:5px}.fund-values b{font-size:11px}}
+</style>
+</head>
+<body>
+<div class="app">
+ <div class="top"><div><div class="brand">💖 กระเป๋าเงินของฉัน</div><div class="sub">ผู้ช่วยตัวจิ๋ว ดูแลเงินทุกบาทของคุณ</div></div><div class="top-actions"><button id="themeToggle" class="theme-toggle" type="button" aria-label="สลับโหมดสี"><span id="themeIcon">🌙</span><span class="switch-track"><span class="switch-knob"></span></span><span id="themeLabel">มืด</span></button><input id="month" class="month" type="month"></div></div>
+ <section class="hero"><svg class="hero-mascot" viewBox="0 0 120 120" aria-label="การ์ตูนกระปุกออมสินน่ารัก"><ellipse cx="60" cy="67" rx="43" ry="34" fill="#ffb8c8"/><ellipse cx="60" cy="70" rx="31" ry="23" fill="#ffd5df"/><path d="M25 48 17 28Q35 29 43 43M95 48l8-20Q85 29 77 43" fill="#ffb8c8" stroke="#f28da6" stroke-width="3" stroke-linejoin="round"/><ellipse cx="47" cy="63" rx="4" ry="5" fill="#34435e"/><ellipse cx="73" cy="63" rx="4" ry="5" fill="#34435e"/><ellipse cx="60" cy="74" rx="11" ry="8" fill="#f28da6"/><circle cx="56" cy="73" r="2" fill="#fff"/><path d="M55 84q5 5 10 0" fill="none" stroke="#a64f70" stroke-width="2.5" stroke-linecap="round"/><path d="M48 32h24" stroke="#ffe9a8" stroke-width="6" stroke-linecap="round"/><path d="M53 25h14" stroke="#ffe9a8" stroke-width="4" stroke-linecap="round"/><circle cx="25" cy="75" r="5" fill="#ff9db5"/><circle cx="95" cy="75" r="5" fill="#ff9db5"/><path d="M40 97v8m40-8v8" stroke="#ffb8c8" stroke-width="7" stroke-linecap="round"/><path d="m91 34 3-6m-9 5 1-7" stroke="#ffe7a1" stroke-width="3" stroke-linecap="round"/></svg><small>💰 เงินคงเหลือสุทธิเดือนนี้</small><div class="balance" id="balance">฿0.00</div><div class="stats"><div class="stat"><small>🌈 รายรับทั้งหมด</small><b class="green" id="incomeTotal">฿0</b></div><div class="stat"><small>🧸 รายจ่ายทั้งหมด</small><b class="red" id="expenseTotal">฿0</b></div></div></section>
+ <nav class="tabs">
+  <button class="tab active" data-tab="home">📊<br>Dashboard</button><button class="tab" data-tab="income">💵<br>รายรับ</button><button class="tab" data-tab="funds">🐷<br>กองเงิน</button><button class="tab" data-tab="expenses">🧾<br>รายจ่าย</button>
+ </nav>
+ <main>
+  <section id="home" class="view">
+   <div class="panel">
+    <div class="row"><div><div class="section">📊 ภาพรวมการเงินของฉัน</div><div class="muted" style="font-size:12px">สรุปสถานะประจำเดือนที่เลือก</div></div><span class="pill">Dashboard</span></div>
+    <div class="grid2" style="margin-top:12px">
+     <div class="stat"><small>💚 รายรับทั้งหมด</small><b class="green" id="dashIncome">฿0.00</b></div>
+     <div class="stat"><small>🧡 รายจ่ายทั้งหมด</small><b class="red" id="dashExpense">฿0.00</b></div>
+     <div class="stat"><small>🐷 จัดสรรเข้ากองเงิน</small><b id="dashAllocated">฿0.00</b></div>
+     <div class="stat"><small>✨ เงินคงเหลือหลังจ่าย</small><b id="dashNet">฿0.00</b></div>
+    </div>
+   </div>
+   <div class="panel">
+    <div class="section">🎯 สุขภาพการเงินเดือนนี้</div>
+    <div class="row"><span class="muted">ใช้จ่ายไปแล้วเทียบกับรายรับ</span><b id="expenseRatio">0%</b></div>
+    <div class="bar" style="height:12px"><span id="expenseRatioBar" style="width:0%;background:linear-gradient(90deg,#55dfad,#79b7ff)"></span></div>
+    <div class="row" style="margin-top:12px"><span class="muted">จำนวนรายการที่บันทึก</span><b id="dashCount">0 รายการ</b></div>
+    <div class="row" style="margin-top:8px"><span class="muted">รายรับเฉลี่ยต่อรายการ</span><b id="avgIncome">฿0.00</b></div>
+   </div>
+   <div class="panel"><div class="section">🐷 เงินของฉันแบ่งไปอยู่ไหนบ้าง</div><div id="allocationSummary" class="list"></div></div>
+   <div class="panel"><div class="row"><div class="section">📈 เป้าหมายเทียบกับใช้จริง</div><span class="pill">รายเดือน</span></div><div id="budgetChart" class="list"></div><div class="foot">เปรียบเทียบวงเงินที่จัดสรรกับยอดใช้จริงของแต่ละกอง</div></div>
+   <div class="panel"><div class="row"><div class="section">🔔 แจ้งเตือนกองเงิน</div><button class="secondary" type="button" id="enableNotify">เปิดแจ้งเตือน</button></div><div id="fundAlerts" class="list"></div><small class="muted">แจ้งเตือนเมื่อยอดคงเหลือไม่เกิน 20% ของงบ หรือใช้เกินงบ</small></div>
+   <div class="panel"><div class="section">📊 รายจ่ายแยกตามหมวด</div><div id="categorySummary" class="list"></div></div>
+   <div class="panel"><div class="row"><div class="section">✨ รายการล่าสุด</div><span class="pill" id="countLabel">0 รายการ</span></div><div id="recent" class="list"></div></div>
+  </section>
+  <section id="income" class="view hidden">
+   <div class="panel"><div class="section">💵 เพิ่มรายรับใหม่</div><form id="incomeForm">
+    <div class="field"><label>ได้เงินจากอะไร</label><input id="incomeName" required placeholder="เช่น เงินเดือน, ค่าทำกราฟิก"></div>
+    <div class="grid2"><div class="field"><label>จำนวนเงิน (บาท)</label><input id="incomeAmount" type="number" min="0.01" step="0.01" required placeholder="0.00"></div><div class="field"><label>วันที่ได้รับเงิน</label><input id="incomeDate" type="date" required></div></div>
+    <div class="field"><label>รายละเอียดเพิ่มเติม / ป้ายกำกับ</label><input id="incomeNote" placeholder="เช่น งานกิจกรรมโรงเรียน #งานพิเศษ"></div><button class="full">💚 บันทึกรายรับ</button>
+   </form></div><div class="panel"><div class="section">📚 ประวัติรายรับ</div><div id="incomeList" class="list"></div></div>
+  </section>
+  <section id="funds" class="view hidden">
+   <div class="panel"><div class="section">🐷 ตั้งค่ากองเงินของฉัน</div><p class="muted">แบ่งเงินเป็นเปอร์เซ็นต์หรือกำหนดเป็นจำนวนบาทก็ได้ เมื่อมีรายรับเพิ่ม ผู้ช่วยจะคำนวณให้ใหม่ทันที</p>
+    <form id="fundForm"><div class="field"><label>ตั้งชื่อกองเงิน</label><input id="fundName" required placeholder="เช่น ค่าใช้จ่ายประจำ"></div>
+    <div class="grid2"><div class="field"><label>วิธีแบ่งเงิน</label><select id="fundType"><option value="percent">แบ่งเป็นเปอร์เซ็นต์ (%)</option><option value="fixed">กำหนดเป็นจำนวนบาท</option></select></div><div class="field"><label>ค่า</label><input id="fundValue" type="number" min="0" step="0.01" required placeholder="เช่น 20"></div></div>
+    <button class="full">➕ เพิ่มกองเงิน</button></form>
+   </div><div class="panel"><div class="row"><div class="section">🪙 กองเงินที่ตั้งไว้</div><button class="secondary" id="resetFunds" type="button">คืนค่าเริ่มต้น</button></div><div id="fundList" class="list"></div><div class="foot">ยอดจัดสรรคำนวณจากรายรับทั้งหมดของเดือนที่เลือก · หากจัดสรรเกินรายรับจะแจ้งเตือน</div></div>
+  </section>
+  <section id="expenses" class="view hidden">
+   <div class="panel"><div class="section">🧾 บันทึกรายจ่ายใหม่</div><form id="expenseForm">
+    <div class="field"><label>จ่ายค่าอะไรไป</label><input id="expenseName" required placeholder="เช่น อาหารกลางวัน, เติมน้ำมัน"></div>
+    <div class="grid2"><div class="field"><label>จำนวนเงิน (บาท)</label><input id="expenseAmount" type="number" min="0.01" step="0.01" required placeholder="0.00"></div><div class="field"><label>วันที่จ่ายเงิน</label><input id="expenseDate" type="date" required></div></div>
+    <div class="grid2"><div class="field"><label>หักจากกองเงิน</label><select id="expenseFund" required><option value="">เลือกกองเงินที่จ่ายจาก...</option></select><small class="muted" id="fundBalanceHint">เลือกกองเงินเพื่อดูยอดคงเหลือ</small></div><div class="field"><label>ป้ายกำกับช่วยจำ</label><input id="expenseTags" placeholder="#งานโรงเรียน #จำเป็น"></div></div>
+    <div class="field"><label>บันทึกช่วยจำเพิ่มเติม (ถ้ามี)</label><textarea id="expenseNote" placeholder="รายละเอียดเพื่อเตือนความจำ"></textarea></div><button class="full">🧡 บันทึกรายจ่าย</button>
+   </form></div><div class="panel"><div class="row"><div class="section">📖 ประวัติรายจ่าย</div><input id="expenseSearch" style="max-width:145px" placeholder="🔎 ค้นหารายการ"></div><div id="expenseList" class="list"></div></div>
+  </section>
+ </main>
+ <div class="foot">🔒 ข้อมูลเก็บอยู่ในอุปกรณ์นี้เท่านั้น · อย่าลืมสำรองข้อมูลเป็นระยะนะ</div>
+</div>
+<script>
+const KEY='mmm_local_v1';
+const today=()=>{const d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10)};
+const monthNow=()=>today().slice(0,7), uid=()=>crypto.randomUUID?crypto.randomUUID():'id-'+Date.now()+'-'+Math.random().toString(16).slice(2);
+function defaultFunds(){return [{id:uid(),name:'ค่าใช้จ่ายประจำ',type:'percent',value:30},{id:uid(),name:'เงินออม',type:'percent',value:20},{id:uid(),name:'เงินลงทุน',type:'percent',value:10},{id:uid(),name:'เงินใช้ส่วนตัว',type:'percent',value:15},{id:uid(),name:'เงินสำรอง',type:'remainder',value:0}]}
+function load(){try{const d=JSON.parse(localStorage.getItem(KEY));if(!d)return {incomes:[],expenses:[],funds:defaultFunds(),theme:'dark'};d.incomes||=[];d.expenses||=[];d.funds||=defaultFunds();d.theme||='dark';d.expenses.forEach(x=>{if(!('fundId'in x))x.legacyCategory=x.category||'รายการเดิม'});return d}catch(e){return {incomes:[],expenses:[],funds:defaultFunds(),theme:'dark'}}}
+let db=load();
+const $=id=>document.getElementById(id), money=n=>'฿'+Number(n||0).toLocaleString('th-TH',{minimumFractionDigits:2,maximumFractionDigits:2});
+const selected=()=>$('month').value||monthNow(), inMonth=x=>x.date?.slice(0,7)===selected();
+const totalIncome=()=>db.incomes.filter(inMonth).reduce((a,x)=>a+Number(x.amount),0), totalExpense=()=>db.expenses.filter(inMonth).reduce((a,x)=>a+Number(x.amount),0);
+function allocated(month=selected()){const income=db.incomes.filter(x=>x.date?.slice(0,7)===month).reduce((a,x)=>a+Number(x.amount),0);let fixed=0,pct=0,rem=[];const items=db.funds.map(f=>{if(f.type==='fixed'){fixed+=+f.value;return {...f,amount:+f.value}}if(f.type==='percent'){const amount=income*(+f.value/100);pct+=amount;return {...f,amount}}rem.push(f);return {...f,amount:0}});const rest=income-fixed-pct;if(rem.length){const share=Math.max(0,rest)/rem.length;items.forEach(x=>{if(x.type==='remainder')x.amount=share})}const total=items.reduce((a,x)=>a+x.amount,0);return {items,total,over:Math.max(0,total-income),unallocated:Math.max(0,income-total)}}
+function spentByFund(id,month=selected()){return db.expenses.filter(x=>x.date?.slice(0,7)===month&&x.fundId===id).reduce((a,x)=>a+Number(x.amount),0)}
+function fundBalance(id,month=selected()){return (allocated(month).items.find(x=>x.id===id)?.amount||0)-spentByFund(id,month)}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function item(title,detail,amount,cls,actions=''){return `<div class="item"><div style="min-width:0"><b>${esc(title)}</b><small>${esc(detail||'')}</small></div><div class="row"><span class="amount ${cls||''}">${amount}</span>${actions}</div></div>`}
+function applyTheme(){document.body.dataset.theme=db.theme||'dark';$('themeToggle').classList.toggle('light',db.theme==='light');$('themeIcon').textContent=db.theme==='light'?'☀️':'🌙';$('themeLabel').textContent=db.theme==='light'?'สว่าง':'มืด';document.querySelector('meta[name="theme-color"]').content=db.theme==='light'?'#f3f6fb':'#101a2b'}
+function renderFundSelect(){const sel=$('expenseFund'),old=sel.value;sel.innerHTML='<option value="">เลือกกองเงินที่จ่ายจาก...</option>'+db.funds.map(f=>`<option value="${esc(f.id)}">${esc(f.name)}</option>`).join('');if(db.funds.some(f=>f.id===old))sel.value=old;updateFundHint()}
+function updateFundHint(){const id=$('expenseFund').value,month=($('expenseDate').value||today()).slice(0,7);$('fundBalanceHint').textContent=id?`ยอดคงเหลือในกองนี้ (${month}): ${money(fundBalance(id,month))}`:'เลือกกองเงินเพื่อดูยอดคงเหลือ'}
+function render(){
+ applyTheme();const inc=totalIncome(),exp=totalExpense(),alloc=allocated();
+ $('balance').textContent=money(inc-exp);$('incomeTotal').textContent=money(inc);$('expenseTotal').textContent=money(exp);
+ $('dashIncome').textContent=money(inc);$('dashExpense').textContent=money(exp);$('dashAllocated').textContent=money(alloc.total);$('dashNet').textContent=money(inc-exp);
+ const ratio=inc?Math.min(100,exp/inc*100):0;$('expenseRatio').textContent=ratio.toFixed(1)+'%';$('expenseRatioBar').style.width=ratio+'%';
+ const mi=db.incomes.filter(inMonth),me=db.expenses.filter(inMonth);$('dashCount').textContent=(mi.length+me.length)+' รายการ';$('avgIncome').textContent=money(mi.length?inc/mi.length:0);
+ $('allocationSummary').innerHTML=alloc.items.length?alloc.items.map(f=>{const spent=spentByFund(f.id),remain=f.amount-spent,p=inc?Math.min(100,f.amount/inc*100):0;return `<div class="fund-card"><div class="row"><b>🐷 ${esc(f.name)}</b><span class="pill">${f.type==='percent'?f.value+'%':f.type==='fixed'?'ยอดคงที่':'ส่วนที่เหลือ'}</span></div><div class="fund-values"><div><small>ตั้งไว้</small><b>${money(f.amount)}</b></div><div><small>ใช้ไป</small><b class="red">${money(spent)}</b></div><div><small>คงเหลือ</small><b class="${remain<0?'overdraw':'positive'}">${money(remain)}</b></div></div><div class="bar"><span style="width:${p}%"></span></div></div>`}).join(''):'<div class="empty">ยังไม่มีกองเงิน</div>';
+
+ $('budgetChart').innerHTML=alloc.items.length?alloc.items.map(f=>{const spent=spentByFund(f.id),target=Math.max(0,f.amount),pct=target?Math.min(100,spent/target*100):spent?100:0;return `<div class="fund-card"><div class="row"><b>${esc(f.name)}</b><span class="pill">${target?(spent/target*100).toFixed(0):0}%</span></div><div class="row" style="margin-top:8px"><small class="muted">เป้าหมาย ${money(target)}</small><small class="muted">ใช้จริง ${money(spent)}</small></div><div class="bar" style="height:11px"><span style="width:${pct}%;background:${spent>target?'var(--red)':'var(--blue)'}"></span></div><div class="row" style="margin-top:6px"><small class="muted">คงเหลือ</small><b class="${target-spent<0?'overdraw':'positive'}">${money(target-spent)}</b></div></div>`}).join(''):'<div class="empty">ยังไม่มีกองเงิน</div>';
+ const alerts=alloc.items.map(f=>{const spent=spentByFund(f.id),remain=f.amount-spent,ratio=f.amount>0?remain/f.amount:0;if(remain<-.009)return {f,remain,status:'เกินงบ',cls:'red',msg:`ใช้เกินงบ ${money(Math.abs(remain))}`};if(f.amount>0&&ratio<=.2)return {f,remain,status:'ใกล้หมด',cls:'red',msg:`เหลือ ${money(remain)} (${(ratio*100).toFixed(0)}%)`};return null}).filter(Boolean);
+ $('fundAlerts').innerHTML=alerts.length?alerts.map(a=>`<div class="item"><div><b>${a.status==='เกินงบ'?'🚨':'⚠️'} ${esc(a.f.name)}</b><small>${a.msg}</small></div><b class="${a.cls}">${a.status}</b></div>`).join(''):'<div class="empty">🎉 ทุกกองเงินยังอยู่ในเกณฑ์ที่กำหนด</div>';
+ if(alloc.over>.009)$('allocationSummary').insertAdjacentHTML('beforeend',`<p class="red">⚠️ ตั้งยอดกองเงินเกินรายรับ ${money(alloc.over)}</p>`);if(alloc.unallocated>.009)$('allocationSummary').insertAdjacentHTML('beforeend',`<p class="muted">เงินที่ยังไม่ได้จัดสรร ${money(alloc.unallocated)}</p>`);
+ const cats={};me.forEach(x=>{const f=db.funds.find(f=>f.id===x.fundId),n=f?f.name:(x.legacyCategory||x.category||'รายการเดิม (ก่อนอัปเดต)');cats[n]=(cats[n]||0)+Number(x.amount)});
+ $('categorySummary').innerHTML=Object.keys(cats).length?Object.entries(cats).sort((a,b)=>b[1]-a[1]).map(([k,v])=>item(k,'สัดส่วน '+(exp?v/exp*100:0).toFixed(1)+'%',money(v),'red')).join(''):'<div class="empty">ยังไม่มีรายจ่ายในเดือนนี้</div>';
+ $('countLabel').textContent=me.length+' รายการ';const recent=[...me.map(x=>({...x,kind:'รายจ่าย'})),...mi.map(x=>({...x,kind:'รายรับ'}))].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,5);
+ $('recent').innerHTML=recent.length?recent.map(x=>{const f=db.funds.find(f=>f.id===x.fundId);return item(x.name,x.kind==='รายรับ'?'รายรับ · '+x.date:(f?f.name:(x.legacyCategory||x.category||'รายการเดิม'))+' · '+x.date,(x.kind==='รายรับ'?'+':'−')+money(x.amount),x.kind==='รายรับ'?'green':'red')}).join(''):'<div class="empty">ยังไม่มีรายการ</div>';
+ $('incomeList').innerHTML=listRecords(db.incomes,'income');$('expenseList').innerHTML=listRecords(db.expenses,'expense');
+ $('fundList').innerHTML=db.funds.map(f=>{const a=alloc.items.find(x=>x.id===f.id),spent=spentByFund(f.id),remain=(a?.amount||0)-spent,desc=f.type==='percent'?f.value+'% ของรายรับ':f.type==='fixed'?money(f.value):'เงินส่วนที่เหลือ';return `<div class="fund-card"><div class="row"><div><b>${esc(f.name)}</b><div class="fund-meta">${desc}</div></div><div class="row"><button class="secondary" onclick="editFund('${f.id}')">แก้ไข</button><button class="danger" onclick="deleteFund('${f.id}')">ลบ</button></div></div><div class="fund-values"><div><small>ยอดตั้งไว้</small><b>${money(a?.amount||0)}</b></div><div><small>ใช้ไป</small><b class="red">${money(spent)}</b></div><div><small>เหลือ</small><b class="${remain<0?'overdraw':'positive'}">${money(remain)}</b></div></div></div>`}).join('')||'<div class="empty">ยังไม่มีกองเงิน</div>';
+ renderFundSelect();
+}
+function listRecords(arr,type){let rows=arr.filter(inMonth).sort((a,b)=>b.date.localeCompare(a.date));if(type==='expense'){const q=$('expenseSearch').value.toLowerCase();rows=rows.filter(x=>(x.name+(x.category||'')+(x.tags||'')+(x.note||'')+(db.funds.find(f=>f.id===x.fundId)?.name||'')).toLowerCase().includes(q))}return rows.length?rows.map(x=>{const f=db.funds.find(f=>f.id===x.fundId),detail=type==='income'?'รายรับ':f?'หักจากกอง: '+f.name:'หมวดเดิม: '+(x.legacyCategory||x.category||'ไม่ระบุ');return item(x.name,detail+' · '+x.date+(x.tags?' · '+x.tags:''),money(x.amount),type==='income'?'green':'red',`<button class="secondary" onclick="editRecord('${type}','${x.id}')">แก้ไข</button><button class="danger" onclick="deleteRecord('${type}','${x.id}')">ลบ</button>`)}).join(''):'<div class="empty">ไม่มีรายการในเดือนนี้</div>'}
+function save(){localStorage.setItem(KEY,JSON.stringify(db));render()}
+
+function editRecord(type,id){
+ const key=type==='income'?'incomes':'expenses',x=db[key].find(v=>v.id===id);if(!x)return;
+ const ask=(label,current)=>prompt(label,current??'');
+ const name=ask('แก้ไขชื่อรายการ',x.name);if(name===null)return;if(!name.trim())return alert('กรุณาระบุชื่อรายการ');
+ const amountRaw=ask('แก้ไขจำนวนเงิน (บาท)',String(x.amount));if(amountRaw===null)return;const amount=Number(amountRaw);if(!Number.isFinite(amount)||amount<=0)return alert('จำนวนเงินต้องมากกว่า 0');
+ const date=ask('แก้ไขวันที่ (YYYY-MM-DD)',x.date);if(date===null)return;if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||Number.isNaN(Date.parse(date)))return alert('รูปแบบวันที่ไม่ถูกต้อง');
+ if(type==='income'){
+  const note=ask('แก้ไขรายละเอียดเพิ่มเติม',x.note||'');if(note===null)return;
+  Object.assign(x,{name:name.trim(),amount,date,note});
+ }else{
+  const fundNames=db.funds.map((f,i)=>`${i+1}. ${f.name}`).join('\n');
+  const currentIndex=db.funds.findIndex(f=>f.id===x.fundId);
+  const choice=ask('เลือกหมายเลขกองเงินที่จ่ายจาก:\n'+fundNames,currentIndex>=0?String(currentIndex+1):'');
+  if(choice===null)return;const idx=Number(choice)-1;if(!Number.isInteger(idx)||!db.funds[idx])return alert('หมายเลขกองเงินไม่ถูกต้อง');
+  const tags=ask('แก้ไขป้ายกำกับ',x.tags||'');if(tags===null)return;
+  const note=ask('แก้ไขบันทึกช่วยจำ',x.note||'');if(note===null)return;
+  Object.assign(x,{name:name.trim(),amount,date,fundId:db.funds[idx].id,tags,note});
+ }
+ save();if(type==='expense')notifyFundStatus(x.fundId,date.slice(0,7));
+}
+function notifyFundStatus(id,month){
+ const f=db.funds.find(v=>v.id===id);if(!f||!("Notification"in window)||Notification.permission!=='granted')return;
+ const budget=allocated(month).items.find(v=>v.id===id)?.amount||0,spent=spentByFund(id,month),remain=budget-spent;
+ if(remain<-.009)new Notification('กองเงินใช้เกินงบ',{body:`${f.name}: เกินงบ ${money(Math.abs(remain))}`});
+ else if(budget>0&&remain/budget<=.2)new Notification('กองเงินใกล้หมด',{body:`${f.name}: เหลือ ${money(remain)}`});
+}
+function deleteRecord(type,id){if(!confirm('ลบรายการนี้ใช่ไหม? ยอดคงเหลือของกองเงินจะคำนวณใหม่'))return;db[type==='income'?'incomes':'expenses']=db[type==='income'?'incomes':'expenses'].filter(x=>x.id!==id);save()}
+function editFund(id){const f=db.funds.find(x=>x.id===id);if(!f)return;const name=prompt('แก้ไขชื่อกองเงิน',f.name);if(name===null)return;const clean=name.trim();if(!clean)return alert('กรุณาระบุชื่อกองเงิน');if(db.funds.some(x=>x.id!==id&&x.name.toLowerCase()===clean.toLowerCase()))return alert('มีกองเงินชื่อนี้อยู่แล้ว');const mode=prompt('พิมพ์ 1 = เปอร์เซ็นต์, 2 = จำนวนเงิน, 3 = เงินส่วนที่เหลือ',f.type==='percent'?'1':f.type==='fixed'?'2':'3');if(mode===null)return;if(!['1','2','3'].includes(mode))return alert('รูปแบบไม่ถูกต้อง');let value=f.value,type=mode==='1'?'percent':mode==='2'?'fixed':'remainder';if(type!=='remainder'){const raw=prompt(type==='percent'?'กำหนดเปอร์เซ็นต์ (%)':'กำหนดจำนวนเงิน (บาท)',String(f.value));if(raw===null)return;value=Number(raw);if(!Number.isFinite(value)||value<0)return alert('กรุณากรอกตัวเลขตั้งแต่ 0 ขึ้นไป')}Object.assign(f,{name:clean,type,value:type==='remainder'?0:value});save()}
+function deleteFund(id){if(db.expenses.some(x=>x.fundId===id))return alert('ลบกองเงินนี้ไม่ได้ เพราะมีประวัติรายจ่ายผูกอยู่ กรุณาแก้ชื่อกองเงินแทน เพื่อรักษาประวัติ');if(confirm('ลบกองเงินนี้ใช่ไหม?')){db.funds=db.funds.filter(x=>x.id!==id);save()}}
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.view').forEach(x=>x.classList.toggle('hidden',x.id!==b.dataset.tab))});
+$('month').value=monthNow();$('month').onchange=render;$('incomeDate').value=today();$('expenseDate').value=today();
+$('enableNotify').onclick=async()=>{if(!('Notification'in window))return alert('เบราว์เซอร์นี้ไม่รองรับการแจ้งเตือน');const p=await Notification.requestPermission();alert(p==='granted'?'เปิดการแจ้งเตือนแล้ว':'ยังไม่ได้อนุญาตการแจ้งเตือน')};
+$('themeToggle').onclick=()=>{db.theme=db.theme==='light'?'dark':'light';save()};$('expenseFund').onchange=updateFundHint;$('expenseDate').onchange=updateFundHint;
+$('incomeForm').onsubmit=e=>{e.preventDefault();const amount=Number($('incomeAmount').value);if(!(amount>0))return alert('กรุณากรอกยอดรายรับให้มากกว่า 0');db.incomes.push({id:uid(),name:$('incomeName').value.trim(),amount,date:$('incomeDate').value,note:$('incomeNote').value});e.target.reset();$('incomeDate').value=today();save()};
+$('expenseForm').onsubmit=e=>{e.preventDefault();const fundId=$('expenseFund').value,amount=Number($('expenseAmount').value),fund=db.funds.find(x=>x.id===fundId);if(!fund)return alert('กรุณาเลือกกองเงินที่ต้องการหักรายจ่าย');if(!(amount>0))return alert('กรุณากรอกจำนวนเงินให้มากกว่า 0');const date=$('expenseDate').value,month=date.slice(0,7),budget=allocated(month).items.find(x=>x.id===fundId)?.amount||0,spent=spentByFund(fundId,month),remaining=budget-spent;if(amount>remaining+.0001&&!confirm(`รายจ่ายนี้เกินยอดคงเหลือของกอง “${fund.name}” อยู่ ${money(amount-remaining)}\nต้องการบันทึกต่อหรือไม่?`))return;db.expenses.push({id:uid(),name:$('expenseName').value.trim(),amount,date,fundId,tags:$('expenseTags').value.trim(),note:$('expenseNote').value.trim()});e.target.reset();$('expenseDate').value=today();save();notifyFundStatus(fundId,month)};
+$('fundForm').onsubmit=e=>{e.preventDefault();const name=$('fundName').value.trim(),type=$('fundType').value,value=Number($('fundValue').value);if(!name)return alert('กรุณาตั้งชื่อกองเงิน');if(db.funds.some(x=>x.name.toLowerCase()===name.toLowerCase()))return alert('มีกองเงินชื่อนี้แล้ว กรุณาใช้ชื่ออื่น');if(!Number.isFinite(value)||value<0)return alert('กรุณากรอกตัวเลขตั้งแต่ 0 ขึ้นไป');db.funds.push({id:uid(),name,type,value});e.target.reset();save()};
+$('resetFunds').onclick=()=>{if(db.expenses.some(x=>x.fundId))return alert('ไม่สามารถคืนค่าเริ่มต้นได้ เพราะมีกองเงินที่มีประวัติรายจ่ายผูกอยู่ กรุณาแก้ไขกองเงินแทน');if(confirm('แทนที่กองเงินปัจจุบันด้วยค่าเริ่มต้น?')){db.funds=defaultFunds();save()}};$('expenseSearch').oninput=render;
+render();if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body></html>
