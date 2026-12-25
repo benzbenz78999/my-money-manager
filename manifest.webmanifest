@@ -1,9 +1,23 @@
+
 {
   "name": "กระเป๋าเงินของฉัน",
   "short_name": "กระเป๋าเงิน",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#0c1525",
   "theme_color": "#101a2b",
-  "description": "จัดการรายรับ กองเงิน และรายจ่ายส่วนตัว"
+  "description": "จัดการรายรับ กองเงิน และรายจ่ายส่วนตัว",
+  "icons": [
+    {
+      "src": "./launchericon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./launchericon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
